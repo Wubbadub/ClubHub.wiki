@@ -16,7 +16,7 @@
 
 
 ####Code-Style Notes
-- consdier following: [Crockford JS Code Conventions](http://javascript.crockford.com/code.html)
+- consider following: [Crockford JS Code Conventions](http://javascript.crockford.com/code.html)
 	- __semicolons__ (don't rely on semi-colon insertion!)
 	- avoid single-line if-statements and don't omit curly braces:
 		- helps avoid code-refactor bugs; nice format below:
