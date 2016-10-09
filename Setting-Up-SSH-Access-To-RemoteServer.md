@@ -1,5 +1,3 @@
-# Connecting to Server
-
 ####Goal
 * log in to remote server via ssh as someUser e.g. `ssh someUser@<server-ip-address-or-hostname>`
 
