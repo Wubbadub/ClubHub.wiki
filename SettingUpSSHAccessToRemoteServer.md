@@ -12,8 +12,8 @@
 ####Optional
 * For convenience: add the following to `~/.ssh/config` on your local machine (create this file if absent):  
 `Host <memorable-abbreviation-of-server>`  
-  `Hostname <server-ip-address>`  
-  `User someUser`  
+    `Hostname <server-ip-address>`  
+    `User someUser`  
     * Notably, more fields may be initialized (`Port`, for example), but this should suffice for basic ssh access.
 * After doing the above: `ssh <memorable-abbreviation-of-server>` is equivalent to `ssh someUser@<server-ip-address-or-hostname>`
 
