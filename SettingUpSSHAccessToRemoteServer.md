@@ -1,6 +1,24 @@
 # Connecting to Server
 
-### Gain Access
+####Goal
+* log in to remote server via ssh as someUser e.g. `ssh someUser@<server-ip-address-or-hostname>`
+
+####Requirements
+* Your __public__ ssh key (i.e. contents of `id_rsa.pub` file) must be appended to `/home/someUser/.ssh/authorized_keys` on the server
+    * Someone with access to the server must help you with this part
+    * Your public ssh key is typically found in `~/.ssh/` on your local machine.
+        * to create a public key if necessary, run `ssh-keygen -t rsa -b 4096 -C "your-email-address-for-ID-purposes"` in `~/.ssh/` on your local machine.
+
+####Optional
+* For convenience: add the following to `~/.ssh/config` on your local machine (create this file if absent):
+            Host <memorable-abbreviation-of-server>
+                Hostname <server-ip-address>
+                User someUser
+    * Notably, more fields may be initialized (`Port`, for example), but this should suffice for basic ssh access.
+* After doing the above: `ssh <memorable-abbreviation-of-server>` is equivalent to `ssh someUser@<server-ip-address-or-hostname>`
+
+
+### Gain Access -- in detail
 
 * Open terminal
 * Setup .ssh folder
