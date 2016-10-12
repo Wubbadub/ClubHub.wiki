@@ -12,7 +12,7 @@
 - Set up a basic GET request and basic POST request (see code repo for details)
 - Tested using _Postman_ (Google App), see image below.
 
-<img src="/Users/JC/Desktop/PostmanBasicPOSTTest.png" />
+<img src="./images/PostmanBasicPOSTTest.png" />
 
 
 ####Code-Style Notes
