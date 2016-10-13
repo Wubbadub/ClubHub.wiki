@@ -2,14 +2,15 @@
 
 ## Design
 
-* [[Problem Definition|ProblemDefinition]]
+* [[Problem Definition]]
 
 ## Technical
+
 * [[Node Style Guide|https://github.com/Wubbadub/node-style-guide]]
-* [[Setting Up SSH Access To Remote Server|Setting Up SSH Access To RemoteServer]]
-* [[Endpoint Setup with Express|Endpoint Setup with Express]]  
+* [[How to: Set Up Server SSH Access]]
+* [[Endpoint Setup with Express]]  
 
 ## Brand
 
 ## Admin
-* [[Meetings|Meetings]]
+* [[Meetings]]
