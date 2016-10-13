@@ -2,6 +2,7 @@
 
 ## Design
 
+* [[Problem Definition|ProblemDefinition]]
 
 ## Technical
 * [[Node Style Guide|https://github.com/Wubbadub/node-style-guide]]
@@ -9,7 +10,6 @@
 * [[Endpoint Setup with Express|Endpoint Setup with Express]]  
 
 ## Brand
-* [[Product Guidelines|ProductGuidelines]]
 
 ## Admin
 * [[Meetings|Meetings]]
