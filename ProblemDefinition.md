@@ -1,12 +1,8 @@
-# Product Guidelines
-
-## Problem Definition
-
-### Users
+## Users
 
 Club Administrators
 
-### Problem
+## Problem
 
 __Problem Statement:__ Club administrators need to establish their club image.
 
@@ -28,18 +24,18 @@ __Problem Statement:__ Club administrators need to establish their club image.
 	* Doesn't know where to recruit
 	* Won't be around forever
 
-## Value Proposition
+# Value Proposition
 
 ClubHub streamlines the setup and maintenance of engaging club websites.
 
-### Key Values
+## Key Values
 
 1. Minimal setup and maintenance
 2. Appealing and professional aesthetic
 3. Transferable ownership
 4. Accessible, consolidated point of contact
 
-### Existing Solutions
+## Existing Solutions
 
 * __Facebook, Meetup, or other social network:__ Account barriers to public, unprofessional, unofficial, not focused. 
 * __Wordpress, Drupal, or other CMS:__ Complicated, time consuming, expensive, not conducive to good design, _terrible_.
